@@ -35,7 +35,7 @@ These are deliberately obvious in the source and should come from the client:
 - **Phone** `+27 11 000 0000` — top bar, FAQ, contact block, footer (4 places)
 - **Email** `hello@bmstax.co.za` — top bar, contact block, footer, form handler
 - **Hours** `Mon–Fri, 08:00–16:30` — top bar, about facts, contact block
-- **Address** `Waterkloofrand Centre 13, 370 Bufflesdrift Rd, Erasmusrand, Pretoria, 0181` — taken from the client's letterhead (Mmankidi), replacing the earlier Illovo/Roxsure address; confirm it is BMS Tax's own
+- **Address** `47 Corlett Drive, Illovo, Sandton, 2196` — the client's latest correction; confirm it is BMS Tax's own before this goes on a live domain
 - **Service list** — six typical offerings; confirm against what BMS Tax actually sells
 - **Deadlines** — the standard SARS calendar (IRP6 Aug/Feb, EMP201 on the 7th, VAT by the 25th, filing season July–November). Confirm wording with the practitioner.
 - **"We reply within one business day"** — a promise; keep only if they can hold it
